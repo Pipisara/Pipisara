@@ -1,10 +1,10 @@
 <!-- ================== HEADER ================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d001a,50:2b0057,100:00e5ff&height=220&section=header&text=Pipisara%20Chandrabhanu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20|%20Cloud%20and%20DevOps&descAlignY=56&descSize=16&descColor=39ff14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d001a,50:2b0057,100:00e5ff&height=220&section=header&text=Pipisara%20Chandrabhanu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=System%20Engineer%20|%20Cloud%20and%20DevOps&descAlignY=56&descSize=16&descColor=39ff14" width="100%"/>
 
 <a href="https://github.com/Pipisara">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=650&lines=%24+whoami;Full-stack+dev+%7C+.NET+%C2%B7+NestJS+%C2%B7+React;Shipping+dashboards+for+the+shop+floor;Cloud+%2B+DevOps+%2B+a+bit+of+design;Building+with+code+%26+chaos+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=650&lines=%24+whoami;System+Engineer+%7C+.NET+%C2%B7+NestJS+%C2%B7+React;Shipping+dashboards+for+the+shop+floor;Cloud+%2B+DevOps+%2B+a+bit+of+design;Building+with+code+%26+chaos+%E2%9A%A1" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@
 
 ```ts
 const pipisara = {
-  role:        "Full-Stack Developer",
+  role:        "System Engineer",
   location:    "🇱🇰 Sri Lanka",
   focus:       ["Production dashboards", "Lean visual management", "CI/CD"],
   stack:       ["TypeScript", "C#/.NET", "NestJS", "React", "SQL Server"],
@@ -68,17 +68,7 @@ const pipisara = {
 <img src="https://streak-stats.demolab.com/?user=Pipisara&theme=tokyonight&hide_border=true&background=0D001A&ring=39FF14&fire=FF00C8&currStreakLabel=39FF14&sideLabels=00E5FF&dates=888888" width="49%"/>
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Pipisara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d001a&title_color=39ff14&text_color=e0e0e0&langs_count=8" width="49%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pipisara&bg_color=0d001a&color=e0e0e0&line=39ff14&point=ff00c8&area=true&area_color=2b0057&hide_border=true&radius=8" width="98%"/>
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Pipisara&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+<img src="https://ghchart.rshah.org/39ff14/Pipisara" width="98%"/>
 
 </div>
 
@@ -89,12 +79,8 @@ const pipisara = {
 <div align="center">
 
 <a href="https://github.com/Pipisara"><img src="https://img.shields.io/badge/GitHub-0d001a?style=for-the-badge&logo=github&logoColor=39FF14"/></a>
-<a href="https://linkedin.com/in/pipisara"><img src="https://img.shields.io/badge/LinkedIn-0d001a?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/></a>
+<a href="https://linkedin.com/in/pipisara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"/></a>
 <a href="https://facebook.com/pipisara.chandrabhanu"><img src="https://img.shields.io/badge/Facebook-0d001a?style=for-the-badge&logo=facebook&logoColor=FF00C8"/></a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 
 </div>
 
