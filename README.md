@@ -1,7 +1,7 @@
 <!-- ================== HEADER ================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d001a,50:2b0057,100:00e5ff&height=230&section=header&text=Pipisara%20Chandrabhanu&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20Creative&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d001a,50:2b0057,100:00e5ff&height=220&section=header&text=Pipisara%20Chandrabhanu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20|%20Cloud%20and%20DevOps&descAlignY=56&descSize=16&descColor=39ff14" width="100%"/>
 
 <a href="https://github.com/Pipisara">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=650&lines=%24+whoami;Full-stack+dev+%7C+.NET+%C2%B7+NestJS+%C2%B7+React;Shipping+dashboards+for+the+shop+floor;Cloud+%2B+DevOps+%2B+a+bit+of+design;Building+with+code+%26+chaos+%E2%9A%A1" alt="Typing SVG" />
